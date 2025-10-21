@@ -1,0 +1,5 @@
+# Dependencies for the Open Library CSV pipeline.
+# The script only relies on the Python standard library plus requests for HTTP calls.
+
+requests>=2.31,<3
+

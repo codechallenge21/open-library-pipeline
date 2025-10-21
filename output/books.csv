@@ -1,0 +1,21 @@
+book_id,handle,title,author_id,author_key,vendor,price,first_publish_year,edition_count,url
+1,the-red-pony,The Red Pony,1,OL25788A,Open Library,50.00,1933,108,https://openlibrary.org/works/OL23197W
+2,black-beauty,Black Beauty,2,OL25123A,Open Library,50.00,1877,107,https://openlibrary.org/works/OL15854658W
+3,the-horse-and-his-boy,The Horse and His Boy,3,OL31574A,Open Library,50.00,1954,169,https://openlibrary.org/works/OL71058W
+4,memoirs-of-sherlock-holmes-11-stories,Memoirs of Sherlock Holmes [11 stories],4,OL161167A,Open Library,50.00,1893,530,https://openlibrary.org/works/OL262463W
+5,pippi-l-ngstrump,Pippi Långstrump,5,OL24950A,Open Library,50.00,1945,116,https://openlibrary.org/works/OL14872925W
+6,daisy-miller,Daisy Miller,6,OL21001A,Open Library,50.00,1877,244,https://openlibrary.org/works/OL276328W
+7,the-return-of-sherlock-holmes,The Return of Sherlock Holmes,4,OL161167A,Open Library,50.00,1903,545,https://openlibrary.org/works/OL262477W
+8,the-complete-sherlock-holmes-4-novels-56-stories,"The Complete Sherlock Holmes [4 novels, 56 stories]",4,OL161167A,Open Library,50.00,1900,118,https://openlibrary.org/works/OL262554W
+9,william-wheeler-hubbell-authorized-to-apply-for-patents,"[William Wheeler Hubbell, authorized to apply for patents.]",7,OL2319898A,Open Library,50.00,1858,241,https://openlibrary.org/works/OL7574091W
+10,la-poetica,La Poetica,8,OL22105A,Open Library,50.00,1479,498,https://openlibrary.org/works/OL151515W
+11,mosby-s-guide-to-nursing-diagnosis,Mosby's guide to nursing diagnosis,9,OL3244142A,Open Library,22.00,2005,8,https://openlibrary.org/works/OL9172331W
+12,physical-therapy-and-massage-for-the-horse,Physical therapy and massage for the horse,10,OL592126A,Open Library,24.00,1995,8,https://openlibrary.org/works/OL3532296W
+13,equine-ophthalmology,Equine ophthalmology,11,OL6928331A,Open Library,21.00,2011,9,https://openlibrary.org/works/OL15883487W
+14,equine-clinical-medicine-surgery-and-reproduction,Equine Clinical Medicine Surgery And Reproduction,12,OL7313292A,Open Library,21.00,2011,9,https://openlibrary.org/works/OL17435638W
+15,anatomy-of-the-horse,Anatomy of the horse,13,OL3158497A,Open Library,21.00,1994,5,https://openlibrary.org/works/OL9043194W
+16,animal-restraint-for-veterinary-professionals,Animal restraint for veterinary professionals,14,OL3236189A,Open Library,15.00,2006,3,https://openlibrary.org/works/OL18729553W
+17,large-animal-internal-medicine,Large Animal Internal Medicine,15,OL2848108A,Open Library,24.00,1990,8,https://openlibrary.org/works/OL8510811W
+18,equine-injury-and-therapy,Equine injury and therapy,16,OL584727A,Open Library,21.00,1987,5,https://openlibrary.org/works/OL3499977W
+19,equine-exercise-physiology,Equine Exercise Physiology,17,OL2735912A,Open Library,18.00,2002,4,https://openlibrary.org/works/OL20991834W
+20,getting-in-ttouch,Getting in ttouch,18,OL404657A,Open Library,20.00,1995,4,https://openlibrary.org/works/OL2756612W
